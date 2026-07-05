@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+    font-family:Segoe UI;
+}
+
+.header{
+    padding:20px;
+    text-align:center;
+    background:#111827;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+.dashboard{
+    display:flex;
+    gap:20px;
+    padding:20px;
+    height:85vh;
+}
+
+.camera-card{
+    flex:1.7;
+    background:#1e293b;
+    border-radius:15px;
+    padding:20px;
+}
+.video-stream{
+    width:100%;
+    height:auto;
+    max-height:70vh;
+
+    object-fit:contain;
+
+    border-radius:15px;
+    border:3px solid #22c55e;
+}
+
+.info-card{
+    flex:1;
+    background:#1e293b;
+    border-radius:15px;
+    padding:20px;
+}
+
+.status{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+    font-size:32px;
+    font-weight:bold;
+    border-radius:12px;
+}
+
+.safe{
+    background:#16a34a;
+}
+
+.warning{
+    background:#f59e0b;
+}
+
+.emergency{
+    background:#dc2626;
+}
+
+.info{
+    margin-top:20px;
+}
+
+.info p{
+    margin-bottom:15px;
+    font-size:18px;
+}
+.system-control{
+    margin-top:20px;
+}
+
+#systemBtn{
+    width:100%;
+    padding:20px;
+    border:none;
+    border-radius:12px;
+    font-size:28px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.system-on{
+    background:#16a34a;
+    color:white;
+}
+
+.system-off{
+    background:#dc2626;
+    color:white;
+}

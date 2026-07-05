@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Driver Drowsiness Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Driver Drowsiness Detection System</h1>
+    </div>
+
+    <div class="dashboard">
+
+        <div class="camera-card">
+            <h2>Live Monitoring</h2>
+
+            <img src="{{ url_for('video_feed') }}"
+                 class="video-stream">
+        </div>
+
+        <div class="info-card">
+
+            <h2>System Status</h2>
+
+            <div class="system-control">
+
+    <button id="systemBtn" class="system-on">
+        SYSTEM ON
+    </button>
+
+</div>
+            <div class="info">
+                <p>Camera : Online</p>
+                <p>Detection : Active</p>
+                <p>ADAS : Running</p>
+                <p>
+Arduino :
+{% if arduino_connected %}
+    <span style="color:#22c55e;">Connected</span>
+{% else %}
+    <span style="color:#ef4444;">Disconnected</span>
+{% endif %}
+</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<script>
+let systemEnabled = true;
+
+document.getElementById("systemBtn").addEventListener("click", () => {
+
+    systemEnabled = !systemEnabled;
+
+    onst btn = document.getElementById("systemBtn");
+
+    if(data.enabled){
+
+        btn.innerText = "SYSTEM ON";
+
+        btn.className = "system-on";
+    }
+    else{
+
+        btn.innerText = "SYSTEM OFF";
+
+        btn.className = "system-off";
+    }
+});
+</script>
+
+</body>
+</html>
